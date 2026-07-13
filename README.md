@@ -88,6 +88,8 @@ It isn't about "AI vs. human" — it's **what a single prompt captures in one pa
 
 **Takeaway:** a single well-composed prompt gets you a startlingly complete, instantly-spectacular living world in one file. Iterative, deliberate engineering is where the long tail lives — **6 custom ocean shader families (7 styles)** instead of 1, 10 coral species, 8 tree shapes, 5 cetacean variants, a walkable third-person character, and the per-subsystem depth of **109 modules and 85 shaders** that a one-shot naturally compresses.
 
+> **Caveat — this isn't a controlled benchmark.** The Fable prompt wasn't maximally detailed; feeding it the component list from the right-hand column above would likely reproduce more of the breadth (more ocean styles, coral species, tree shapes). The gap that resists prompting is **depth and correctness** — a working GPGPU compute wave sim, genuinely distinct shaders that all render right, the debugged edge-cases (like the instanced-`ShaderMaterial` matrix math) — the things you converge on by *iterating against what actually rendered*, not by describing them once. So read this as "what this particular one-shot captured vs. what iterative engineering adds," not as a measured claim about the ceiling of either approach.
+
 ## Running it
 
 The scene is a single self-contained file with no build step. You can:
